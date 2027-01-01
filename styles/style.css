@@ -1,0 +1,177 @@
+:root {
+    --ink: #14213d;
+    --paper: #f3f6f8;
+    --line: #c5d0da;
+    --blue: #1746d1;
+    --yellow: #ffd23f;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font: 1rem/1.6 Archivo, system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+}
+
+a {
+    color: var(--blue);
+    text-underline-offset: 3px;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.1;
+    font-stretch: 115%;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.wrap {
+    width: min(100% - 2.5rem, 68rem);
+    margin-inline: auto;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 1.25rem;
+}
+
+.nav a {
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.nav nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.brand {
+    font-weight: 800;
+    font-stretch: 125%;
+    font-size: 1.25rem;
+}
+
+.hero {
+    background: var(--blue);
+    color: #fff;
+    padding-block: clamp(4rem, 12vw, 8rem);
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    font-weight: 800;
+    max-width: 15ch;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 45ch;
+    margin-block: 1.5rem 2rem;
+}
+
+.button {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--ink);
+    padding: .8rem 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.hero .button:focus-visible {
+    outline-color: #fff;
+}
+
+section.wrap {
+    padding-block: 4rem;
+}
+
+.product {
+    display: grid;
+    grid-template-columns: 1.3fr 2fr auto;
+    gap: .75rem 2rem;
+    align-items: center;
+    padding-block: 1.75rem;
+    border-top: 2px solid var(--line);
+}
+
+.product dl {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+dt {
+    font-size: .85rem;
+}
+
+dd {
+    font-weight: 700;
+}
+
+.price {
+    font-size: 1.75rem;
+    font-weight: 800;
+    text-align: right;
+}
+
+.product>a {
+    grid-column: 1 / -1;
+}
+
+.help p {
+    font-size: 1.25rem;
+    max-width: 50ch;
+}
+
+footer {
+    background: var(--ink);
+    color: #fff;
+    padding-block: 3rem;
+}
+
+footer a {
+    color: var(--yellow);
+}
+
+footer a:focus-visible {
+    outline-color: #fff;
+}
+
+@media (max-width: 45rem) {
+    .product {
+        grid-template-columns: 1fr;
+    }
+
+    .price {
+        text-align: left;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

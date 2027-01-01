@@ -1,0 +1,27 @@
+{
+  "name": "cicd",
+  "version": "1.0.0",
+  "description": "",
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdurrehman-nfm/Practice-Devops.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abdurrehman-nfm/Practice-Devops/issues"
+  },
+  "homepage": "https://github.com/abdurrehman-nfm/Practice-Devops#readme",
+  "devDependencies": {
+    "htmlhint": "^1.9.2",
+    "parcel": "^2.16.4",
+    "stylelint": "^17.16.0"
+  }
+}
